@@ -87,7 +87,7 @@
 
 <div align="center">
   <h2>🚀&nbsp; FEATURED BUILDS // PRODUCTS</h2>
-  <p><i>Kuru DevWorks çatısı altında geliştirdiğim ürünler &bull; tamamı ve ayrıntıları: <a href="https://www.kurudevworks.com/isler">kurudevworks.com</a></i></p>
+  <p><i>Kuru DevWorks çatısı altında yayında olan ürünler &bull; tamamı ve ayrıntıları: <a href="https://www.kurudevworks.com/isler">kurudevworks.com</a></i></p>
 
   <br/>
 
@@ -95,12 +95,8 @@
   <a href="https://www.kurudevworks.com/isler/civar-online"><img src="https://raw.githubusercontent.com/yunusemrekuru/yunusemrekuru/main/assets/project_civar.svg" alt="Civar Online" width="49%" /></a>
   <a href="https://www.kurudevworks.com/isler/memify"><img src="https://raw.githubusercontent.com/yunusemrekuru/yunusemrekuru/main/assets/project_memify.svg" alt="Memify" width="49%" /></a>
   <a href="https://www.kurudevworks.com/isler/groomdeck"><img src="https://raw.githubusercontent.com/yunusemrekuru/yunusemrekuru/main/assets/project_groomdeck.svg" alt="GroomDeck" width="49%" /></a>
-  <a href="https://www.kurudevworks.com/isler/pofi"><img src="https://raw.githubusercontent.com/yunusemrekuru/yunusemrekuru/main/assets/project_pofi.svg" alt="Pofi" width="49%" /></a>
   <a href="https://www.kurudevworks.com/isler/knife-throw-challenge"><img src="https://raw.githubusercontent.com/yunusemrekuru/yunusemrekuru/main/assets/project_knife.svg" alt="Knife Throw Challenge" width="49%" /></a>
   <a href="https://www.kurudevworks.com/isler/planovanet"><img src="https://raw.githubusercontent.com/yunusemrekuru/yunusemrekuru/main/assets/project_planovanet.svg" alt="PlanovaNet" width="49%" /></a>
-  <a href="https://www.kurudevworks.com/isler/turquaz"><img src="https://raw.githubusercontent.com/yunusemrekuru/yunusemrekuru/main/assets/project_turquaz.svg" alt="Turquaz" width="49%" /></a>
-  <a href="https://www.kurudevworks.com/isler/kuryemapp"><img src="https://raw.githubusercontent.com/yunusemrekuru/yunusemrekuru/main/assets/project_kuryemapp.svg" alt="Kuryemapp" width="49%" /></a>
-  <a href="https://www.instagram.com/kurudevworks"><img src="https://raw.githubusercontent.com/yunusemrekuru/yunusemrekuru/main/assets/project_wasl.svg" alt="Wasl" width="49%" /></a>
 
   <br/><br/>
 
